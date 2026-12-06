@@ -1,10 +1,9 @@
 # Hello, I'm Melih! 👋
-"I'm a software engineering student and a machine learning enthusiast."
+"I'm a software engineer and a machine learning enthusiast."
 
 ## About Me
 - 👨‍💻 I'm currently working on: Data structures, algorithms, and machine learning projects
 - 📚 I’m currently learning: Advanced Python, Machine Learning, and Deep Learning
-- 🎓 Studying Software Engineering in Istanbul, Turkey
 - 📩 How to reach me: [kucuk.melih@outlook.com](mailto:kucuk.melih@outlook.com)
 
 - ## Let's Connect!
@@ -48,16 +47,6 @@
 - **[Personal Website](https://github.com/kucukmelih/PersonalWebsite)**: My personal website showcasing my projects, skills, and contact information. (Currently Working On)
 - **[Terminal ToDo](https://github.com/kucukmelih/Python_Projects/tree/main/CS50P_Final_Project)**: For CS50's Python Final Project.
 - **[Text Browser](https://github.com/kucukmelih/Python_Projects/tree/main/Text_Browser)**: A Python project inspired by the 'more' command, allowing text file navigation in the terminal, and additionally, a GUI version using Tkinter for a more user-friendly experience.
-
-## My Notes (I will be uploading it soon.)
-- **[Data Structures and Algorithms](https://github.com/kucukmelih/DataStructuresAndAlgorithms)**: Notes and problem solutions on data structures and algorithms.
-- **[Data Manipulation](#)**  
-  - NumPy
-  - Pandas
-- **[Data Visualization](#)**  
-  - Matplotlib  
-  - Seaborn
-- **[Machine Learning]()**
 
 ## Top Languages
 ![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=kucukmelih&layout=compact&theme=radical)
